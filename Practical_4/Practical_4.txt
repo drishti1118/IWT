@@ -1,0 +1,9 @@
+Practical 4: Course Information Webpage
+
+Aim
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 4.
+Student: Drishti| Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
