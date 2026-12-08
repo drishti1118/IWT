@@ -1,0 +1,9 @@
+Practical 17: CSS Transforms Transitions and Animation
+
+Aim
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 17.
+Student: Drishti | Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
