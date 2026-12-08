@@ -1,0 +1,9 @@
+Practical 7: HTML5 Form Validation
+
+Aim
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 7.
+Student: Drishti | Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
