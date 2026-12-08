@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Effects</title>
+<style>
+body {
+text-align: center;
+font-family: Arial;
+background: lightgray;
+}
+.card {
+width: 200px;
+padding: 20px;
+margin: 30px auto;
+background: white;
+border: 2px solid black;
+transition: transform 0.5s;
+}
+.card:hover {
+transform: scale(1.1) rotate(3deg);
+}
+button {
+padding: 10px 20px;
+background: blue;
+color: white;
+border: none;
+transition: background 0.5s;
+}
+button:hover {
+background: green;
+transform: translateY(-5px);
+}
+img {
+width: 150px;
+transition: transform 0.5s;
+}
+img:hover {
+transform: rotate(10deg);
+}
+h1 {
+animation: move 2s infinite alternate;
+}
+@keyframes move {
+from {
+transform: translateX(-20px);
+}
+to {
+transform: translateX(20px);
+}
+}
+</style>
+</head>
+<body>
+<h1>CSS Animation Effects</h1>
+<div class="card">
+<h2>Product Card</h2>
+<img src="product.jpg" alt="Product Image">
+<p>Beautiful Product</p>
+<button>Buy Now</button>
+</div>
+</body>
+</html>
