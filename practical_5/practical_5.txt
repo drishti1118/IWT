@@ -1,0 +1,9 @@
+Practical 5: College Event Media Webpage
+
+Aim
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 5.
+Student: Drishti | Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
