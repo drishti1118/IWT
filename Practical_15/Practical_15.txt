@@ -1,0 +1,9 @@
+Practical 15: Responsive News Portal
+
+Aim
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 15.
+Student: Drishti  | Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
