@@ -1,0 +1,9 @@
+Practical 24: Responsive Website Mini Project
+
+Aim
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 24.
+Student: Drishti| Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
