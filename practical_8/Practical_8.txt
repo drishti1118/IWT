@@ -1,0 +1,9 @@
+Practical 8: SEO-Friendly Course Webpage
+
+Aim
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 8.
+Student: Drishti | Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
