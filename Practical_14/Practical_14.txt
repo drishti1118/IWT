@@ -1,0 +1,9 @@
+Practical 14: Flexbox Food Menu
+
+Aim
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 14.
+Student: Drishti| Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
