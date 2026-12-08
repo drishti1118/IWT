@@ -1,0 +1,9 @@
+Practical 1: Client-Server Architecture and HTTP Requests
+
+Aim
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 1.
+Student: Drishti | Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
