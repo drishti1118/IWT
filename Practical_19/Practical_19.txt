@@ -1,0 +1,9 @@
+Practical 19: Bootstrap Student Portal
+
+Aim
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 19.
+Student: Drishti | Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
