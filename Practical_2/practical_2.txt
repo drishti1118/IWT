@@ -1,0 +1,9 @@
+Practical 2: HTML5 Personal Profile
+
+Aim
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 2.
+Student: Drishti | Roll No.: 2610991061| Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
