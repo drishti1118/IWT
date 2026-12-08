@@ -1,0 +1,9 @@
+Practical 21: Responsive Testing and Optimization
+
+Aim
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Relevant details
+Source: 2610991061_Drishti_IWT.pdf, Experiment 21.
+Student: Drishti | Roll No.: 2610991061 | Group: G9B | Semester: 1st BE (CSE)
+The complete practical record, including its output screenshots, is included as the PDF in the repository root.
